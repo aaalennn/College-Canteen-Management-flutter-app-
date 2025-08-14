@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1092958236695",
+    "project_id": "canteenfoodapp",
+    "storage_bucket": "canteenfoodapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092958236695:android:a004a2e53fac539cbc6c52",
+        "android_client_info": {
+          "package_name": "com.example.canteen_food_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGN1Hyf_BidguoqWemh1syMgkxF14LFXM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
